@@ -1,14 +1,14 @@
-# InfoSeek 🔍
+# InfoSeek 
 
 **InfoSeek** is a modern, high-performance, intelligent mock search platform designed with a clean, minimalist production-grade UI. Inspired by the aesthetics of Google Search and modern AI tools, it provides a fast and highly responsive user experience.
 
-## ✨ Features
+##  Features
 - **Production-Grade UI**: Carefully crafted light mode design with glassmorphic touches, subtle borders, and precise alignment.
 - **Smart Search Suggestions**: Instant real-time search suggestions with full keyboard navigation (Arrow keys + Enter) and click-outside dismissal.
 - **Responsive Layout**: perfectly centered fluid layout that adapts dynamically to ultra-wide desktop monitors, tablets, and mobile devices.
 - **Client-Side Engine**: Performs intelligent mock relevance scoring based on document titles, descriptions, and tag associations.
 
-## 🛠 Tech Stack
+##  Tech Stack
 - **Framework**: React 18
 - **Build Tool**: Vite
 - **Language**: TypeScript
@@ -18,7 +18,7 @@
 
 ---
 
-## 🚀 Running Locally
+##  Running Locally
 
 To run InfoSeek on your own machine, ensure you have [Node.js](https://nodejs.org/) installed, then follow these steps:
 
@@ -43,7 +43,7 @@ To run InfoSeek on your own machine, ensure you have [Node.js](https://nodejs.or
 
 ---
 
-## ☁️ Running in GitHub Codespaces
+##  Running in GitHub Codespaces
 
 You can run this project entirely in your browser using GitHub Codespaces without installing anything locally.
 
@@ -64,7 +64,7 @@ You can run this project entirely in your browser using GitHub Codespaces withou
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 - `src/pages/` - Main views (Landing Page, Search Results Page).
 - `src/components/` - Reusable UI components (SearchBar, SearchResultCard).
 - `src/data/` - Mock JSON databases containing searchable documents.
