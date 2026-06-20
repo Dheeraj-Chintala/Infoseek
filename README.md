@@ -25,7 +25,7 @@ To run InfoSeek on your own machine, ensure you have [Node.js](https://nodejs.or
 1. **Clone the repository** (if you haven't already):
    ```bash
    git clone https://github.com/Dheeraj-Chintala/Infoseek.git
-   cd "Infoseek project"
+   cd "Infoseek"
    ```
 
 2. **Install dependencies**:
